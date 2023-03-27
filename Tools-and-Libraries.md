@@ -4,7 +4,7 @@
 ## ReactDOMClient
 * The newest version of it, will look something like this in the index.js file:
 
-`     const rootNode = document.createElement("div");`
+     `const rootNode = document.createElement("div");`
      `rootNode.id = "root";`
      `document.body.appendChild(rootNode);`
 
@@ -22,26 +22,26 @@ The first 3 lines I added since I wanted to create the html file using the htmlW
 ## babel
 * Is a tool for loading JS files that have JSX in them. Super important to add it, or else the React code won't work. 
 In the webpack config file I needed to add these lines:
-`module: {
-    rules: [
-      {
-        test: /\.js$/,
-        exclude: /node_modules/,
-        use: {
-          loader: "babel-loader",
-          options: {
-            presets: [
-              ["@babel/preset-env", { targets: "defaults" }],
-              [
-                "@babel/preset-react",
-                {
-                  runtime: "automatic",
-                },
-              ],
-            ],
-          },
-        },
-      },`
+`module: {`
+    `rules: [`
+      `{`
+        `test: /\.js$/,`
+        `exclude: /node_modules/,`
+        `use: {`
+          `loader: "babel-loader",`
+          `options: {`
+            `presets: [`
+              `["@babel/preset-env", { targets: "defaults" }],`
+              `[`
+                `"@babel/preset-react",`
+                `{`
+                  `runtime: "automatic",`
+                `},`
+              `],`
+            `],`
+          `},`
+        `},`
+      `},`
 
 ## Routes
 
@@ -52,10 +52,10 @@ In the webpack config file I needed to add these lines:
 ## loaders
 * It's important, when using webpack to have a rule for each file type, although I am not sure yet why that is (meaning, I don't know what the different types of loaders are, what is the difference and so on).
 For the time being, this project uses:
-`{
-        test: /\.css$/i,
-        use: ["style-loader", "css-loader"],
-      },`
+`      {`
+        `test: /\.css$/i,`
+        `use: ["style-loader", "css-loader"],`
+      `},`
 And has  a rule for all other files like so:
 `{
         test: /\.txt$/i,
