@@ -104,6 +104,12 @@ All of this didn't work to push the changes without having [Git Credential Manag
 # i18next
 A library that helps add multi language support, and is considered an industry standard. 
 [Video tutorial](https://www.youtube.com/watch?v=w04LXKlusCQ&ab_channel=Classsed)
+### [Steps](https://www.i18next.com/overview/getting-started):
+1. `npm install react-i18next i18next`
+2. Add the code from the Basic sample into `index.js` file
+3. `npm install i18next-browser-languagedetector`
+4. `npm install i18next-http-backend`
+
 
 # Some smaller additions:
 ### [Normalize.css](https://necolas.github.io/normalize.css/)
