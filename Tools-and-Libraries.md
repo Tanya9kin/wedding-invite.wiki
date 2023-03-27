@@ -4,17 +4,17 @@
 ## ReactDOMClient
 * The newest version of it, will look something like this in the index.js file:
 
-`     const rootNode = document.createElement("div");
+      const rootNode = document.createElement("div");
       rootNode.id = "root";
       document.body.appendChild(rootNode);
 
       const root = ReactDOMClient.createRoot(document.getElementById("root"));
 
-     root.render(
-     <React.StrictMode>
-        <RouterProvider router={router} />
-     </React.StrictMode>
-     );`
+      root.render(
+      <React.StrictMode>
+         <RouterProvider router={router} />
+      </React.StrictMode>
+      );
 
 
 The first 3 lines I added since I wanted to create the html file using the htmlWebpackPlugin, instead of having a template html. Not necessary, but worked well for me. I saw a lot of implementations for adding the code, and for now I can't say I fully understand them, it will be a mission for a later date to understand what "hydrateRoot" means and why in this case I needed to use "creatRoot" and "render" instead. 
@@ -22,26 +22,22 @@ The first 3 lines I added since I wanted to create the html file using the htmlW
 ## babel
 * Is a tool for loading JS files that have JSX in them. Super important to add it, or else the React code won't work. 
 In the webpack config file I needed to add these lines:
-`module: {`
-    `rules: [`
-      `{`
-        `test: /\.js$/,`
-        `exclude: /node_modules/,`
-        `use: {`
-          `loader: "babel-loader",`
-          `options: {`
-            `presets: [`
-              `["@babel/preset-env", { targets: "defaults" }],`
-              `[`
-                `"@babel/preset-react",`
-                `{`
-                  `runtime: "automatic",`
-                `},`
-              `],`
-            `],`
-          `},`
-        `},`
-      `},`
+
+      module: {
+        rules: [
+          {
+            test: /\.js$/,
+            exclude: /node_modules/,
+            use: {
+              loader: "babel-loader",
+              options: {
+                presets: [
+                 ["@babel/preset-env", { targets: "defaults" }],
+                 [
+                   "@babel/preset-react",
+                   {
+                     runtime: "automatic",
+                   }
 
 ## Routes
 
@@ -52,28 +48,31 @@ In the webpack config file I needed to add these lines:
 ## loaders
 * It's important, when using webpack to have a rule for each file type, although I am not sure yet why that is (meaning, I don't know what the different types of loaders are, what is the difference and so on).
 For the time being, this project uses:
-`      {`
-        `test: /\.css$/i,`
-        `use: ["style-loader", "css-loader"],`
-      `},`
+
+          {
+            test: /\.css$/i,
+            use: ["style-loader", "css-loader"],
+          },
+
 And has  a rule for all other files like so:
-`{
-        test: /\.txt$/i,
-        type: "asset/source",
-      },
-      {
-        test: /\.(png|svg|jpg|jpeg|gif|ico)$/i,
-        type: "asset/resource",
-      },
-      {
-        test: /\.(woff|woff2|eot|ttf|otf)$/i,
-        type: "asset/resource",
-      },
-    ],
-  },
-  resolve: {
-    extensions: ["*", ".js", ".jsx"],
-  },` 
+
+           {
+             test: /\.txt$/i,
+             type: "asset/source",
+           },
+           {
+             test: /\.(png|svg|jpg|jpeg|gif|ico)$/i,
+             type: "asset/resource",
+           },
+           {
+             test: /\.(woff|woff2|eot|ttf|otf)$/i,
+             type: "asset/resource",
+           },
+         ],
+       },
+       resolve: {
+         extensions: ["*", ".js", ".jsx"],
+       },
 
 ## [HtmlWebpackPlugin](https://github.com/jantimon/html-webpack-plugin)
 * Used this to make the html file from which the website begins loading. 
