@@ -102,6 +102,8 @@ All of this didn't work to push the changes without having [Git Credential Manag
 ([Found the solution here](https://github.com/git-lfs/git-lfs/issues/1159))
 
 # i18next
+A library that helps add multi language support, and is considered an industry standard. 
+[Video tutorial](https://www.youtube.com/watch?v=w04LXKlusCQ&ab_channel=Classsed)
 
 # Some smaller additions:
 ### [Normalize.css](https://necolas.github.io/normalize.css/)
