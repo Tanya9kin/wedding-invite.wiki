@@ -99,6 +99,7 @@ And has  a rule for all other files like so:
 * [Setup](https://docs.netlify.com/large-media/setup/)
 * Bonus: [Transform images](https://docs.netlify.com/large-media/transform-images/)
 All of this didn't work to push the changes without having [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager/blob/main/README.md) set up, since it needs a login to git, and the regular prompt to login in the terminal is not supported anymore.
+([Found the solution here](https://github.com/git-lfs/git-lfs/issues/1159))
 
 # i18next
 
