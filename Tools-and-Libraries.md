@@ -3,19 +3,19 @@
 
 ## ReactDOMClient
 * The newest version of it, will look something like this in the index.js file:
-`
-     const rootNode = document.createElement("div");
-     rootNode.id = "root";
-     document.body.appendChild(rootNode);
 
-     const root = ReactDOMClient.createRoot(document.getElementById("root"));
+`     const rootNode = document.createElement("div");`
+     `rootNode.id = "root";`
+     `document.body.appendChild(rootNode);`
 
-     root.render(
-     <React.StrictMode>
-        <RouterProvider router={router} />
-     </React.StrictMode>
-     );
-`
+     `const root = ReactDOMClient.createRoot(document.getElementById("root"));`
+
+     `root.render(`
+     `<React.StrictMode>`
+        `<RouterProvider router={router} />`
+     `</React.StrictMode>`
+     `);`
+
 
 The first 3 lines I added since I wanted to create the html file using the htmlWebpackPlugin, instead of having a template html. Not necessary, but worked well for me. I saw a lot of implementations for adding the code, and for now I can't say I fully understand them, it will be a mission for a later date to understand what "hydrateRoot" means and why in this case I needed to use "creatRoot" and "render" instead. 
 
