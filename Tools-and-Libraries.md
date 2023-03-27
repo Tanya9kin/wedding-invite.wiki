@@ -110,6 +110,7 @@ A library that helps add multi language support, and is considered an industry s
 CSS code that normalizes the style of all browsers to one standard, so that the site will look good on all browsers. 
 I imported it at the beginning of the main CSS file in the project, so that this is the first thing to load.
 ### [Flags API](https://flagsapi.com/#quick)
+Was the first thing I used to add a flag icon, but later on used the `flag-icon` library.
 
 
 # Most Important Lesson:
