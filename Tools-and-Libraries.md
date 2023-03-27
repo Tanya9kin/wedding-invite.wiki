@@ -4,7 +4,7 @@
 ## ReactDOMClient
 * The newest version of it, will look something like this in the index.js file:
 
-     `const rootNode = document.createElement("div");
+`     const rootNode = document.createElement("div");
      rootNode.id = "root";
      document.body.appendChild(rootNode);
 
